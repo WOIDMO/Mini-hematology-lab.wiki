@@ -8,4 +8,4 @@ The AI software is still being developed.
 # Getting started
 
 1. [Construction](https://github.com/WOIDMO/Mini-hematology-lab/wiki/Construction)
-1. [Countring chamber](https://github.com/WOIDMO/Mini-hematology-lab/wiki/Counting-chamber)
+1. [Counting chamber](https://github.com/WOIDMO/Mini-hematology-lab/wiki/Counting-chamber)
