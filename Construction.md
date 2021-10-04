@@ -1,12 +1,12 @@
 These are preliminary instructions that will be more detailed later on.
 
-# Print the files from the stl-directory:
+# Print the files from the stl-directory
 
 The microscope is a standard Openflexure microscope with a modified stage and base to accommodate the touch screen.
 
 * Print all the stl files with PLA-filament.
 
-# Assemble the microscope:
+# Assemble the microscope
 [This video](https://www.youtube.com/watch?v=Ec65Ky3U3Lo&t=851s) has detailed instructions on how to assemble the Openflexure parts. When the Openflexure parts are done, continue with the points below.
 
 * Attach the microscope stage with hex screws.
@@ -23,12 +23,14 @@ The microscope is a standard Openflexure microscope with a modified stage and ba
 
 The microscope can now be powered from the motor controller board.
 
-# Software:
+**If the screen flashes a bright white after booting, the USB cables are too long or not suitable to carry the power (voltage drop). This is especially important when using a USB battery pack to power the microscope.**
+
+# Software
 
 * Load the code from the Arduino directory onto the Arduino Nano. Use the Arduino IDE to do this.
 * Load the Raspberry Pi image onto an SD-card and insert into the Raspberry Pi.
 
-# Useful Openflexure commands:
+# Useful Openflexure commands
 
 ofm upgrade
 
