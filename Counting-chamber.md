@@ -1,6 +1,6 @@
 # Construction
 
-Print the counting chamber with an LDA printer. Glue in the bottom cover glass with super glue. Clean the cover glass with a q-tip soaked in acetone to remove excess glue. The slide is designed for 22 mm cover glasses.
+Print the counting chamber with an LDA printer. Glue in the bottom cover glass with super glue. Clean the cover glass with a Q-tip soaked in acetone to remove excess glue. The slide is designed for 22 mm cover glasses.
 
 # Staining solution
 
