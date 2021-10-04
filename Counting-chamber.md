@@ -9,7 +9,7 @@ Glue in the bottom cover glass with super glue. Clean the cover glass with a Q-t
 # Staining solution
 
 * 10 mg crystal violet
-* 900 mg NaCl (0.9%, 0.45% could stain better)
+* 900 mg NaCl (0.9%, 0.45% could stain better while maintaining integrity)
 * 100 ml DH2O
 
 Microwave or heat to help dissolve the solids. Store the solution in an amber bottle and keep dark.
