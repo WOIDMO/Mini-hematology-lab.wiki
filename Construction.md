@@ -25,5 +25,5 @@ The microscope can now be powered from the motor controller board.
 
 # Software:
 
-* Load the code from the Arduino directory onto the Uno.
+* Load the code from the Arduino directory onto the Arduino Nano.
 * Load the Raspberry Pi image onto a card and insert into the Raspberry Pi.
