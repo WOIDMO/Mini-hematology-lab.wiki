@@ -8,7 +8,9 @@ Print the counting chamber with an LDA printer. Glue in the bottom cover glass w
 * 900 mg NaCl
 * 100 ml DH2O
 
+Microwave or heat to help dissolve the solids.
 Before use, filter the solution with a syringe filter.
+
 # Staining protocol
 
 * 2uL blood
