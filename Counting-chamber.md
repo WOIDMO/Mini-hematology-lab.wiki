@@ -1,0 +1,17 @@
+# Construction
+
+Print the counting chamber with an LDA printer. Glue in the bottom cover glass with super glue. Clean the cover glass with a q-tip soaked in acetone to remove excess glue.
+
+# Staining solution
+
+* 10 mg crystal violet
+* 900 mg NaCl
+* 100 ml DH2O
+
+Before use, filter the solution with a syringe filter.
+# Staining protocol
+
+* 2uL blood
+* 08 uL staining solution
+
+Obtain peripheral blood with a lancet finger puncture. Aspirate 2uL of the drop with a pipette. Add the blood to the staining solution (a PCR tube is large enough to hold the volume). Mix well by pipetting up/down. Place 100uL of the mix on the slide and place the top cover glass on top.
