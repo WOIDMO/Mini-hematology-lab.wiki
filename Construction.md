@@ -7,7 +7,7 @@ The microscope is a standard Openflexure microscope with a modified stage and ba
 * Print all the stl files with PLA-filament.
 
 # Assemble the microscope:
-[This video](https://www.youtube.com/watch?v=Ec65Ky3U3Lo&t=851s) has detailed instructions on how to assemble the Openflexure parts.
+[This video](https://www.youtube.com/watch?v=Ec65Ky3U3Lo&t=851s) has detailed instructions on how to assemble the Openflexure parts. When the Openflexure parts are done, continue with the points below.
 
 * Attach the microscope stage with hex screws.
 * Mount the screen in the printed plastic frame.
