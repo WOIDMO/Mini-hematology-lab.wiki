@@ -17,6 +17,6 @@ Before use, filter the solution with a syringe filter.
 * 2uL blood
 * 98 uL staining solution
 
-Obtain peripheral blood with a micro-lancet finger puncture. Aspirate 2uL of the drop with a pipette. Add the blood to 98uL of the staining solution (a PCR tube is large enough to hold the volume). Mix well by pipetting up/down. Pipette 100uL of the stained mix on the slide and place the top cover glass on top.
+Obtain peripheral blood with a micro-lancet finger puncture. Aspirate 2uL of the drop with a pipette. Add the blood to 98uL of the staining solution (a PCR tube is large enough to hold the volume). Mix well by pipetting up/down. Pipette 100uL of the stained mix on the slide and place a cover glass on top.
 
 Place the slide on the microscope stage. Wait a minute for the liquid to settle and the stain to permeate the cells.
