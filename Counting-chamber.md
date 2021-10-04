@@ -9,7 +9,7 @@ Glue in the bottom cover glass with super glue. Clean the cover glass with a Q-t
 # Staining solution
 
 * 10 mg crystal violet
-* 900 mg NaCl
+* 900 mg NaCl (0.9%, 0.45% could stain better)
 * 100 ml DH2O
 
 Microwave or heat to help dissolve the solids. Store the solution in an amber bottle and keep dark.
@@ -21,6 +21,6 @@ Before use, filter the solution with a syringe filter.
 * 2uL blood
 * 98 uL staining solution
 
-Obtain peripheral blood with a micro-lancet finger puncture. Aspirate 2uL of the drop with a pipette. Add the blood to 98uL of the staining solution (a PCR tube is large enough to hold the volume). Mix well by pipetting up/down. Pipette 100uL of the stained mix on the slide and place a cover glass on top.
+Obtain peripheral blood with a micro-lancet finger puncture. Aspirate 2uL of the drop with a pipette. Add the blood to 98uL of the staining solution (a PCR tube is large enough to hold the volume). Mix well by pipetting up/down. Wait >5 min for the stain to permeate the cells. Pipette 100uL of the stained mix on the slide and place a cover glass on top.
 
-Place the slide on the microscope stage. Wait a minute for the liquid to settle and the stain to permeate the cells.
+Place the slide on the microscope stage. Wait a minute for the liquid to settle.
