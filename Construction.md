@@ -29,6 +29,9 @@ The microscope can now be powered from the motor controller board.
 * Load the Raspberry Pi image onto a card and insert into the Raspberry Pi.
 
 # Useful Openflexure commands:
+
 ofm upgrade
+
 ofm restart
+
 ofm status
