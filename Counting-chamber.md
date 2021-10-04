@@ -2,7 +2,9 @@
 
 Print the counting chamber with an LDA printer. Cure the chamber underwater for best results.
 
-Glue in the bottom cover glass with super glue. Clean the cover glass with a Q-tip soaked in acetone to remove excess glue. Sand the edges of the counting chamber lightly with 150 grit to make the chamber fit the microscope stage. The slide is designed for 22 mm cover glasses.
+The counting chamber is designed for 22 mm cover glasses.
+
+Glue in the bottom cover glass with super glue. Clean the cover glass with a Q-tip soaked in acetone to remove excess glue. Sand the edges of the counting chamber lightly with 150 grit to make the chamber fit the microscope stage.
 
 # Staining solution
 
