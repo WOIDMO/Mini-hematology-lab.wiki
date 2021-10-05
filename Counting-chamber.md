@@ -8,6 +8,8 @@ Glue in the bottom cover glass with super glue. Clean the cover glass with a Q-t
 
 # Staining solution
 
+_Note: this protocol will change to Giemsa stain_
+
 * 10 mg crystal violet
 * 900 mg NaCl (0.9%, 0.45% could stain better while maintaining integrity)
 * 100 ml DH2O
