@@ -10,11 +10,7 @@ Glue in the bottom cover glass with super glue. Clean the cover glass with a Q-t
 
 **Giemsa** (Preferred)
 
-**Step 1:**
-* Add 100 mg Giemsa powder in 100 ml ethanol
-
-**Step 2:**
-* 1 ml Giemsa in ethanol (or 1 mg of Giemsa powder)
+* 20 mg Giemsa powder
 * 100 ml PBS (pH 7.4) or use Evian bottled water (pH 7.36)
 
 **Alternative CV**
