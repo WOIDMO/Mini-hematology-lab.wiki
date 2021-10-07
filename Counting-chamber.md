@@ -8,8 +8,8 @@ Glue in the bottom cover glass with super glue. Clean the cover glass with a Q-t
 
 # Staining solution
 
-**Giemsa 3%** (Preferred)
-* 23 mg Giemsa powder
+**Giemsa** (Preferred)
+* 1 mg Giemsa powder
 * 100ml PBS (pH 7.4) or use Evian bottled water (pH 7.36)
 
 **CV**
