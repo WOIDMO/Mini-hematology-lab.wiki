@@ -10,10 +10,27 @@ Glue in the bottom cover glass with super glue. Clean the cover glass with a Q-t
 
 # Staining solution
 
-**Giemsa** (Preferred)
+**Giemsa** (Preferred - in progress)
+
+> Prepare the stock solution (WHO MM-SOP-02)
+* 10 glass beads (cleaned with methanol)
+* 152 mg Giemsa powder
+* 10 ml absolute methanol (or ethanol)
+
+  Dissolve by shaking 2 min
+
+* 10 ml glycerol (add)
+
+  Shake for 5 min (shake bottle every day for 7 days)
+  (conc: 7.6mg/ml)
+
+
+> Working solution
 
 * 2 mg Giemsa powder
 * 100 ml PBS (pH 7.4) or use Evian bottled water (pH 7.36)
+
+Discard after 6 hours!
 
 **Alternative CV**
 * 10 mg crystal violet
