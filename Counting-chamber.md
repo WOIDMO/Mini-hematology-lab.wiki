@@ -23,9 +23,9 @@ Glue in the bottom cover glass with super glue. Clean the cover glass with a Q-t
 
   Shake for 5 min (shake bottle every day for 7 days)
 
-  DO NOT CONTAMINATE WITH WATER!!!
+DO NOT CONTAMINATE WITH WATER!!!
 
-  Usable 2 years from preparation date (conc: 7.6mg/ml)
+Usable 2 years from preparation date (conc: 7.6mg/ml)
 
 
 > Working solution
