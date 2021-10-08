@@ -22,7 +22,10 @@ Glue in the bottom cover glass with super glue. Clean the cover glass with a Q-t
 * 10 ml glycerol (add)
 
   Shake for 5 min (shake bottle every day for 7 days)
-  (conc: 7.6mg/ml)
+
+  DO NOT CONTAMINATE WITH WATER!!!
+
+  Usable 2 years from preparation date (conc: 7.6mg/ml)
 
 
 > Working solution
