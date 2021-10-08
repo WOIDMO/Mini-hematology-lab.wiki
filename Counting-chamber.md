@@ -6,6 +6,8 @@ The counting chamber is designed for 22 mm cover glasses.
 
 Glue in the bottom cover glass with super glue. Clean the cover glass with a Q-tip soaked in acetone to remove excess glue. Sand the edges of the counting chamber lightly with 150 grit to make the chamber fit the microscope stage.
 
+<img src="https://github.com/WOIDMO/Mini-hematology-lab/blob/main/counting_chamber/Counting_chamber.png" width="200" height="200">
+
 # Staining solution
 
 **Giemsa** (Preferred)
