@@ -33,6 +33,7 @@ Usable 2 years from preparation date (conc: 7.6mg/ml)
 * 100 ul stock Giemsa
 * 900 ul PBS (pH 7.4) or use Evian bottled water (pH 7.36)
 
+Filter the working solution with a syringe filter.
 Discard after 6 hours!
 
 **Alternative CV**
