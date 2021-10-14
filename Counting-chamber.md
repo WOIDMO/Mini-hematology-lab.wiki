@@ -30,8 +30,8 @@ Usable 2 years from preparation date (conc: 7.6mg/ml)
 
 > Working solution
 
-* 2 mg Giemsa powder
-* 100 ml PBS (pH 7.4) or use Evian bottled water (pH 7.36)
+* 100 ul stock Giemsa
+* 900 ul PBS (pH 7.4) or use Evian bottled water (pH 7.36)
 
 Discard after 6 hours!
 
